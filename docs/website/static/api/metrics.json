@@ -8,12 +8,12 @@
   {
     "id": "snapshot_ts",
     "label": "Snapshot Timestamp",
-    "value": "2026-12-22T08:27:48.477Z"
+    "value": "2026-12-23T08:18:57.810Z"
   },
   {
     "id": "npm:@abimongo/core:week",
     "label": "@abimongo/core - last week",
-    "value": 18
+    "value": 20
   },
   {
     "id": "npm:@abimongo/core:month",
@@ -23,12 +23,12 @@
   {
     "id": "npm:@abimongo/core:year",
     "label": "@abimongo/core - last year",
-    "value": 637
+    "value": 639
   },
   {
     "id": "npm:@abimongo/cli:week",
     "label": "@abimongo/cli - last week",
-    "value": 20
+    "value": 17
   },
   {
     "id": "npm:@abimongo/cli:month",
@@ -38,22 +38,22 @@
   {
     "id": "npm:@abimongo/cli:year",
     "label": "@abimongo/cli - last year",
-    "value": 598
+    "value": 599
   },
   {
     "id": "npm:@abimongo/logger:week",
     "label": "@abimongo/logger - last week",
-    "value": 17
+    "value": 18
   },
   {
     "id": "npm:@abimongo/logger:month",
     "label": "@abimongo/logger - last month",
-    "value": 82
+    "value": 81
   },
   {
     "id": "npm:@abimongo/logger:year",
     "label": "@abimongo/logger - last year",
-    "value": 691
+    "value": 692
   },
   {
     "id": "npm:@abimongo/create:week",
@@ -63,11 +63,11 @@
   {
     "id": "npm:@abimongo/create:month",
     "label": "@abimongo/create - last month",
-    "value": 136
+    "value": 135
   },
   {
     "id": "npm:@abimongo/create:year",
     "label": "@abimongo/create - last year",
-    "value": 938
+    "value": 939
   }
 ]

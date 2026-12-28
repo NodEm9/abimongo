@@ -1,26 +1,26 @@
 [
   {
     "package": "@abimongo/core",
-    "week": 18,
-    "month": 92,
-    "year": 654
+    "week": 29,
+    "month": 101,
+    "year": 666
   },
   {
     "package": "@abimongo/cli",
-    "week": 11,
-    "month": 82,
-    "year": 608
+    "week": 22,
+    "month": 94,
+    "year": 620
   },
   {
     "package": "@abimongo/logger",
-    "week": 12,
-    "month": 83,
-    "year": 702
+    "week": 15,
+    "month": 87,
+    "year": 706
   },
   {
     "package": "@abimongo/create",
-    "week": 19,
-    "month": 142,
-    "year": 955
+    "week": 27,
+    "month": 152,
+    "year": 965
   }
 ]
